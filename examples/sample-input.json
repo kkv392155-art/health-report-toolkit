@@ -1,0 +1,4 @@
+{"date": "2027-01-01",
+ "sleep": {"duration_h": 7.2, "deep_h": 1.1, "rem_h": 1.5, "awakenings": 2, "vs_7day": "close to average"},
+ "resting_hr": 58,
+ "activity": {"steps": 6200, "steps_7day_avg": 5250, "hr_avg": 74, "hr_min": 58, "hr_max": 118, "hrv_ms": 41, "spo2_avg": 97}}
